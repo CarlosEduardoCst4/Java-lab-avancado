@@ -12,11 +12,22 @@ public class Assento {
 
     private String nome;
 
+    @OneToOne(mappedBy = "assento")
+    private Cliente cliente;
+
     private Assento(){}
 
-    private Assento(String nome) {
+    public Assento(String nome) {
         super();
         this.nome = nome;
+    }
+
+    public Cliente getCliente() {
+        return cliente;
+    }
+
+    public void setCliente(Cliente cliente) {
+        this.cliente = cliente;
     }
 
     public Long getId() {
