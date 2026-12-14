@@ -11,6 +11,8 @@
         <class>modelo.basico.umpraum.Cliente</class>
         <class>modelo.basico.umpramuitos.Pedido</class>
         <class>modelo.basico.umpramuitos.ItemPedido</class>
+        <class>modelo.basico.muitospramuitos.Sobrinho</class>
+        <class>modelo.basico.muitospramuitos.Tio</class>
 
         <properties>
             <property name="javax.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
