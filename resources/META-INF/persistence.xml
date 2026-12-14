@@ -9,6 +9,8 @@
         <class>modelo.basico.Produto</class>
         <class>modelo.basico.umpraum.Assento</class>
         <class>modelo.basico.umpraum.Cliente</class>
+        <class>modelo.basico.umpramuitos.Pedido</class>
+        <class>modelo.basico.umpramuitos.ItemPedido</class>
 
         <properties>
             <property name="javax.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
