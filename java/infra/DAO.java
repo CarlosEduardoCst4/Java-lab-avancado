@@ -66,6 +66,20 @@ public class DAO<E> {
         return query.getResultList();
     }
 
+    public List<E> consultar(String nomeConsulta, Object... params){
+        TypedQuery<E> query = em.createNamedQuery(nomeConsulta, classe);
+
+        for (int i = 0; i< params.length; i +=2){
+            query.setParameter(params[i].toString(), params[i+1]);
+        }
+        return query.getResultList();
+    }
+
+    public E consultarUm(String nomeConulta, Object... params){
+        List<E> list = consultar(nomeConulta, params);
+        return list.isEmpty() ? null : list.get(0);
+    }
+
     public void fechar(){
         em.close();
     }

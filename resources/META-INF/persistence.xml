@@ -5,6 +5,7 @@
              xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
     <persistence-unit name="Exercicios-jpa">
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+        <mapping-file>META-INF/consultas.xml</mapping-file>
         <class>modelo.basico.Usuario</class>
         <class>modelo.basico.Produto</class>
         <class>modelo.basico.umpraum.Assento</class>
@@ -13,6 +14,13 @@
         <class>modelo.basico.umpramuitos.ItemPedido</class>
         <class>modelo.basico.muitospramuitos.Sobrinho</class>
         <class>modelo.basico.muitospramuitos.Tio</class>
+        <class>modelo.basico.muitospramuitos.Ator</class>
+        <class>modelo.basico.muitospramuitos.Filme</class>
+        <class>modelo.basico.composicao.Endereco</class>
+        <class>modelo.basico.composicao.Fornecedor</class>
+        <class>modelo.basico.composicao.Funcionario</class>
+        <class>modelo.basico.heranca.Aluno</class>
+        <class>modelo.basico.heranca.AlunoBolsista</class>
 
         <properties>
             <property name="javax.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
